@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Admin Login</h2>
+    <img src="SCClogo.png" alt="School Logo" class="logo">
+
+    <form id="loginForm" action="admin-login.php" method="POST">
+      <div class="input-box">
+        <input type="text" name="username" id="username" placeholder="Username" required>
+      </div>
+      <div class="input-box">
+        <input type="password" name="password" id="password" placeholder="Password" required>
+      </div>
+      <div class="button-row">
+        <button type="submit" class="btn-signin">Login</button>
+        <a href="register_admin.html" class="btn-signup">Sign Up</a>
+      </div>
+    </form>
+    <a href="index.html" class="btn-secondary">Back to Home Page</a>
+    <p id="error" style="color:red; text-align:center;"></p>
+  </div>
+</body>
+</html>
